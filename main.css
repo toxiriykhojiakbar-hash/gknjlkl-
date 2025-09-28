@@ -1,0 +1,185 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+body{
+    background-color: #ededed;
+    font-family: Arial, sans-serif;
+}
+.header{
+background-color: #fff;
+}
+.container{
+    max-width: 1420px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+}
+.navigator{
+    display: flex;
+    justify-content: space-between;
+}
+.ota{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 85px;
+    height: 60px;
+    border: 0.5px solid black;
+    border-radius: 10px;
+
+}
+.doda{
+    display: flex;
+    gap: 20px;  
+}
+.ota2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    width: 120px;
+    background-color: blue;
+    color: white;
+    border-radius: 10px;
+}
+.kot{
+    margin-top: 10px;
+}
+.doda2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.header{
+    height: 100px;
+}
+.container2{
+    max-width: 1200px;
+    padding-left: 35px;
+}
+.title{
+    color: #444444;
+    font-size: 24px;
+    margin-top: 25px;
+}
+.wrap{
+    display: flex;
+    justify-content: space-between;
+}
+.hop{
+    padding-top: 30px;
+    border-radius: 15px;
+    padding-left: -200px;
+}
+.header2{
+    margin-top: 10px
+}
+.oppo:hover{
+    width: 200px;
+    height: 50px;
+    background-color: orange;
+    border-radius: 15px;
+}
+.oppo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.pizda{
+    margin-top: -285px;
+    margin-left: 1245px;
+    border-radius: 10px;
+}
+.yeban{
+    border-radius: 10px;
+    width: 440px;
+    height: 100px;
+    background-color: #fff;
+}
+.navigator3{
+    display: flex;
+    gap: 20px;
+    margin-left: 300px;
+    margin-top: -240px;
+}
+.yeban2{
+    border-radius: 10px;
+    width: 440px;
+    height: 100px;
+    background-color: #fff;
+}
+.title3{
+    padding: 7px 7px;
+}
+.nba{
+    justify-content: center;
+    display: flex;
+    gap: 30px;
+}
+.poshol{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30px;
+    height: 30px;
+    background-color: #ededed;;
+}
+.nba2{
+    margin-top: 8px;
+    justify-content: center;
+    display: flex;
+    gap: 35px;
+}
+.lolipop{
+    margin-left: 15px;
+    margin-top: 10px
+}
+.popopo{
+    color: #c9c9c9;
+    margin-left: 100px;
+    margin-top: -70px;
+}
+.utah{
+    margin-left: 100px;
+    margin-top: 10px;
+}
+.yeban3{
+    border-radius: 10px;
+    width: 440px;
+    height: 100px;
+    background-color: #fff;
+}
+.navigator4{
+    display: flex;
+    gap: 20px;
+    margin-left: 300px;
+    margin-top: 20px;
+}
+.yeban4{
+    border-radius: 10px;
+    width: 440px;
+    height: 100px;
+    background-color: #fff;
+}
+.topchik{
+    margin-left: 15px;
+    margin-top: 10px
+}
+.popop2{
+    margin-left: 100px;
+    margin-top: -80px;
+}
+.pidr{
+    margin-left: 100px;
+    margin-top: 5px;
+    color: #494949;
+}
+.popop3{
+   color: #c9c9c9;
+   margin-left: 100px;
+    margin-top: -80px;
+}
